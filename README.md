@@ -27,8 +27,8 @@ A Voigt profile models the convolution of Gaussian (Doppler/instrumental) broade
 - **Unbiased error scaling ($\chi^2_\nu \approx 1.0$):** Reduced chi-squared values remain tightly centered around `0.99–1.01` across all regimes, confirming well-calibrated noise and unbiased error scaling from the non-linear least-squares fits.
 
 ## Figures
-- **Emission Line Fits & Residuals:** `![Emission Voigt Fits](voigt_emission_snr_fits.png)`
-- **Absorption Line Fits & Residuals:** `![Absorption Voigt Fits](voigt_absorption_snr_fits.png)`
+- **Emission Line Fits & Residuals:** ![Emission Voigt Fits](voigt_emission_snr_fits.png)
+- **Absorption Line Fits & Residuals:** ![Absorption Voigt Fits](voigt_absorption_snr_fits.png)
 
 ## Repository Structure
 - `voigt-line-profile-fitting-snr.ipynb` — Google Colab notebook with synthetic data generation, fit/residual plots, 100-trial Monte Carlo analysis, and summary tables.
